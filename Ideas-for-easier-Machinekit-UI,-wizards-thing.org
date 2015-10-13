@@ -1,0 +1,7 @@
+** Goals
+- Should be easy to use
+- Should support different capes out-of-the-box
+- Should provide wizards for standard-features (steppers, probing, IO-pins...)
+- Should come with UI and configuration templates for standard-machines (3/4/5 axis CNC, lathe, 3D printer, ...)
+** Non-Goals
+- 
